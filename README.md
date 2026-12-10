@@ -157,7 +157,7 @@ Example metrics include:
 - Feature Prioritization
 - KPI Definition
 - Storytelling with Presentations
-
+- SWOT Analysis 
 ---
 
 ## Repository Structure
